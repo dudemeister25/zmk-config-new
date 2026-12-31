@@ -126,12 +126,12 @@
             // ---------------------------------------------------------------------------------------------------------------------------------
             // |   ~   |  !   |  @   |  #   |  $   |  %   |                                         |  ^   |  &   |  *   |  (   |  )   |      |
             // |  DEL  |  F1  |  F2  |  F3  |  F4  |  F5  |                                         |  F6  |  _   |  +   |  {   |  }   |  |   |
-            // |       |  F7  |  F8  |  F9  |  F10 |  F11 | Vol -| Vol +|      **     |      |      |  F12 |  =   |  |   | HOME |  END |      |
+            // |       |  F7  |  F8  |  F9  |  F10 |  F11 | Vol -| Vol +|      **     |      |caps w|  F12 |  =   |  |   | HOME |  END |      |
             //                       |      |      |      |      |      |      **     |      |      |      |      |      |
             bindings = <
             &kp TILDE &kp EXCLAMATION &kp AT_SIGN &kp HASH &kp DOLLAR &kp PERCENT                   &kp CARET &kp AMPERSAND &kp ASTERISK &kp LEFT_PARENTHESIS &kp RIGHT_PARENTHESIS &trans
             &kp DEL   &kp F1  &kp F2  &kp F3  &kp F4  &kp F5                                        &kp F6 &kp UNDERSCORE &kp PLUS &kp LEFT_BRACE &kp RIGHT_BRACE &kp PIPE
-            &trans    &kp F7  &kp F8 &kp F9 &kp F10 &kp F11 &trans &trans              &trans &trans &kp F12 &kp EQUAL &kp PIPE &kp HOME &kp END &trans
+            &trans    &kp F7  &kp F8 &kp F9 &kp F10 &kp F11 &trans &trans              &trans &caps_word &kp F12 &kp EQUAL &kp PIPE &kp HOME &kp END &trans
                                              &trans &trans &trans &trans &trans        &trans &trans &trans &trans &trans
             >;
 
